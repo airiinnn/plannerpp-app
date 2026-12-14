@@ -23,7 +23,7 @@ export const modalSlice = createSlice({
   reducers: {
     showModal: (state, action: PayloadAction<ShowModalPayload>) => {
       state.modalType = action.payload.modalType;
-      action.payload.taskId && (state.selectedTaskId = action.payload.taskId)
+      if (action.payload.taskId) state.selectedTaskId = action.payload.taskId;
       state.isShown = true;
     },
 

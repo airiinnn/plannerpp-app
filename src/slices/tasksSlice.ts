@@ -96,7 +96,7 @@ export const tasksSlice = createSlice({
     updateTaskStatus: (state, action: PayloadAction<UpdateTaskStatusPayload>) => {
       const { taskId, newStatus } = action.payload;
       const targetTask = state.tasks.find((task) => task.id === taskId);
-      targetTask && (targetTask.status = newStatus);
+      if (targetTask) targetTask.status = newStatus;
     }
   }
 })

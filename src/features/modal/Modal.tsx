@@ -41,7 +41,7 @@ function Modal() {
     switch (modalType) {
       case "tag-add":
         return (
-          <Form submitHandler={(event) => null}>
+          <Form submitHandler={() => null}>
             <InputTitle name="title" defaultValue="New tag" />
             <ButtonSubmit text="Add" />
           </Form>
@@ -49,7 +49,7 @@ function Modal() {
 
       case "tag-delete":
         return (
-          <Form submitHandler={(event) => null}>
+          <Form submitHandler={() => null}>
             <InputTitle name="title" defaultValue="Tag to be deleted" />
             <ButtonSubmit text="Delete" />
           </Form>
@@ -57,7 +57,7 @@ function Modal() {
 
       case "tag-update":
         return (
-          <Form submitHandler={(event) => null}>
+          <Form submitHandler={() => null}>
             <InputTitle name="title" defaultValue="Tag to be renamed" />
             <InputTitle name="new-title" defaultValue="New tag" />
             <ButtonSubmit text="Update" />
@@ -66,7 +66,7 @@ function Modal() {
 
       case "task-add":
         return (
-          <Form submitHandler={(event) => null}>
+          <Form submitHandler={() => null}>
             <InputTitle
               name="title"
               defaultValue="Title"
@@ -107,7 +107,7 @@ function Modal() {
 
       case "task-update":
         return (
-          <Form submitHandler={(event) => null}>
+          <Form submitHandler={() => null}>
             <InputTitle
               name="title"
               defaultValue={selectedTask ? selectedTask.title : "Title"}

@@ -1,3 +1,7 @@
+/* eslint-disable react-hooks/refs --
+   react-beautiful-dnd's render-prop API requires spreading `provided.*` props and
+   passing `provided.innerRef` (a callback ref) during render; the rule misreads
+   this as reading a ref's value. */
 import React from "react";
 
 import "./kanban-column.scss";

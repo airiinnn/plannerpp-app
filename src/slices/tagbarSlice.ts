@@ -52,11 +52,13 @@ export const tagbarSlice = createSlice({
   name: "tagbar",
   initialState,
   reducers: {
+    // Placeholder until adding tags is implemented; keeps the typed action creator.
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars
     addTag: (state, action: PayloadAction<string>) => {},
 
     toggleSelected: (state, action: PayloadAction<string>) => {
       const targetTag = state.tags.find((tag) => tag.title === action.payload);
-      targetTag && (targetTag.selected = !targetTag.selected);
+      if (targetTag) targetTag.selected = !targetTag.selected;
     }
   }
 })
